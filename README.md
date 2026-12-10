@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hey, I'm Sai Varshith! 👋
 
-<!--
-**sai-varshith-108/sai-varshith-108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Student | Developer | Creative Problem Solver
 
-Here are some ideas to get you started:
+I'm a computer science enthusiast who loves exploring technology, experimenting with ideas, and building things that solve problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working across different domains of programming, from artificial intelligence and computer vision to software development and creative coding.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 AI & Data Science undergraduate, graduating in 2030.
+- 💻 Exploring software development, AI and computer vision.
+- 🧠 Interested in understanding how things work, not just making them work.
+- 🛠️ Building projects across different areas of technology.
+- 🚀 Always learning, experimenting and creating.
+
+## ⚙️ Technologies & Tools
+
+**Languages**
+- Python
+- C
+- HTML (Basics)
+
+**Libraries & Frameworks**
+- OpenCV
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- MediaPipe
+
+**Tools**
+- Git & GitHub
+- Visual Studio Code
+
+## 🚀 Featured Projects
+
+| Project | Description | Domain |
+|---|---|---|
+| Air Mouse | A real-time hand-tracking virtual mouse using computer vision. | Computer Vision |
+| Facial Attendance System | A facial recognition-based attendance project. | AI / Computer Vision |
+| Machine Learning Experiments | Predictive modelling and data analysis using Python. | Machine Learning |
+
+## 🌱 Currently Exploring
+
+- Computer Vision & Artificial Intelligence
+- Data Structures & Algorithms
+- Software Engineering
+- Machine Learning
+- Digital Systems & Logic Design
+
+## 💡 My Approach
+
+> Don't just learn the technology. Understand it, experiment with it, and build something with it.
+
+---
+
+*Building things, one project at a time.*
